@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coulomb Master</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; }
+  code, pre { font-family: ui-monospace, monospace; }
+  pre { background: color-mix(in srgb, currentColor 8%, transparent); padding: 0.75rem 1rem; border-radius: 6px; overflow-x: auto; }
+  small { opacity: 0.75; }
+</style>
+</head>
+<body>
+<h1>Coulomb Master</h1>
+<p>A desktop app for Ubuntu 22.04 and 26.04 that sets how a Dell XPS 13 7390 charges its battery,
+including custom start and stop levels and an optional switch that enforces the start level.</p>
+
+<h2>Install</h2>
+<ol>
+  <li>Download <a href="pool/main/c/cmaster/cmaster_0.4.0_all.deb">cmaster_0.4.0_all.deb</a>.</li>
+  <li>In the folder you saved it to, run:
+    <pre>sudo apt install ./cmaster_0.4.0_all.deb</pre></li>
+</ol>
+<p>Installing it also adds this apt repository, so new versions arrive with your normal updates
+(Software Updater, or <code>sudo apt update</code> and <code>sudo apt upgrade</code>).
+It adds one file, <code>/etc/apt/sources.list.d/cmaster.sources</code>, which contains this signing key:</p>
+<pre>24A0 8083 9997 49D5 8E7B  10FD 8FF1 BEA7 A3A8 4175</pre>
+
+<h2>Good to know</h2>
+<ul>
+  <li>It is made for the XPS 13 7390 and has only been tested on that model.</li>
+  <li>After upgrading to a new Ubuntu release, turn this repository back on in
+    <b>Software &amp; Updates</b> → <b>Other Software</b>. Ubuntu turns off other repositories while upgrading.</li>
+  <li>To remove the app and this repository: <code>sudo apt purge cmaster</code></li>
+</ul>
+
+<p><small>BSD-3-Clause license. This project is not affiliated with, endorsed by, or sponsored by Dell Technologies.</small></p>
+</body>
+</html>

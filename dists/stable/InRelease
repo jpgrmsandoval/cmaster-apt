@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Mon, 21 Dec 2026 16:12:57 +0000
+Description: Coulomb Master packages
+Label: Coulomb Master
+Origin: Coulomb Master
+Suite: stable
+MD5Sum:
+ 01af487c7b0ae1fa18bde40d5d7692e6             1205 main/binary-amd64/Packages
+ 2dba094aa648dae21a10329c552f64ed              779 main/binary-amd64/Packages.gz
+SHA1:
+ 34085bd25890e634ab1d577d23dc66a29a47022b             1205 main/binary-amd64/Packages
+ 86dd63172ac97f13d7bb29f48168769fcdb04c01              779 main/binary-amd64/Packages.gz
+SHA256:
+ 364b3d08bf46e652ac745b3b6dc4d8f361c16c222a6ced75ebdc39d108637f0f             1205 main/binary-amd64/Packages
+ 406c69d7630d8df5aa8f83fdb2692ba303b951c6213cac878adb106159983be7              779 main/binary-amd64/Packages.gz
+SHA512:
+ 26a824ff1d95e816bba2d58146c2c40fae3c289d14cb1eabc1e2810c9b160e6e012abbad7d27d6bd7a6bc41e7faa77de642244915ddf546e00c45ff3475589b5             1205 main/binary-amd64/Packages
+ c0921ffb81d53a956026f2efece7f5aee6a8d90d933211baf97b66582e1eb7c1f05575b8fd0432cd1d00e3ded28e0411f3cba80acc2c7f2c47ac0fde8ea38631              779 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQQkoICDmZdJ1Y57EP2P8b6no6hBdQUCaylQCQAKCRCP8b6no6hB
+dYDbAP9CLoLObQvb45U82g9s8S8KKQ/+GVS2LV3aW/M3OLYjBQEAofmSQxgsjRq3
+KRuMvQobZ30YiscBbIXel+1oRIk//AQ=
+=oZtz
+-----END PGP SIGNATURE-----
