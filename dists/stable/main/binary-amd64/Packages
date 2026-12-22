@@ -27,3 +27,32 @@ Description: battery charge limits for the Dell XPS 13 7390
  This project is not affiliated with, endorsed by, or sponsored by Dell
  Technologies.
 
+Package: cmaster
+Architecture: all
+Version: 0.5.0
+Priority: optional
+Section: utils
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Installed-Size: 121
+Depends: gir1.2-adw-1 (>= 1.1), gir1.2-gtk-4.0 (>= 4.6), pkexec, python3 (>= 3.10), python3-gi
+Conflicts: xps13-7390-power-manager
+Replaces: xps13-7390-power-manager
+Filename: pool/main/c/cmaster/cmaster_0.5.0_all.deb
+Size: 22616
+MD5sum: e1c14f46249eb6c4813c4c00cfcef350
+SHA1: 475b83c7f76ed8915a84bf34275d114f868bbff2
+SHA256: b84cd627b05833219937bfa12a488af22db31dde1722aa4597805703cd20d541
+SHA512: def4ac3e5b5c760b825b745e6f809f209762c14d14b1ac603c977ebd216572553e45a365b9a491b631e63645fa38cbaf1ee3804f9220aeafcf2a59640abaac1f
+Description: battery charge limits for the Dell XPS 13 7390
+ Desktop app for choosing how a Dell XPS 13 7390 charges its battery,
+ including custom levels at which charging starts and stops.
+ .
+ Settings are stored in the computer's BIOS, so they are shared with Windows.
+ .
+ Installing this package adds its apt repository
+ (https://jpgrmsandoval.github.io/cmaster-apt), so updates arrive with system
+ updates.
+ .
+ This project is not affiliated with, endorsed by, or sponsored by Dell
+ Technologies.
+
